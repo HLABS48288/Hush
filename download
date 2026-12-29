@@ -1,0 +1,48 @@
+# Build output
+bin/
+obj/
+build/
+dist/
+out/
+
+# Temporary and cache files
+temp/
+tmp/
+cache/
+*.tmp
+*.temp
+*.cache
+
+# Logs
+logs/
+*.log
+
+# Backups
+backup/
+backups/
+*.bak
+*.old
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.key
+*.private
+secrets/
+private/
+
+# Editor and operating-system files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test and coverage output
+TestResults/
+coverage/
+*.coverage
