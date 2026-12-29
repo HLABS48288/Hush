@@ -1,0 +1,171 @@
+WINDOWS SECURITY DETECTION NOTICE
+
+Some users may encounter Windows Security or Microsoft Defender
+warnings when downloading, installing or running Hush.
+
+These detections may be false positives resulting from the
+application's architecture and its unconventional approach to
+system-wide advertisement filtering.
+
+Unlike traditional browser-based ad blockers, Hush operates
+at the system level. It uses local DNS filtering, compiled
+hosts tables and a background helper process to provide
+advertisement and tracker blocking across Windows.
+
+Certain behaviours associated with these components may
+trigger heuristic antivirus detection.
+
+A security detection does not automatically establish that
+Hush contains malicious software. However, Hush Labs does
+not claim that every detection is necessarily incorrect.
+
+WHY HUSH MAY TRIGGER DETECTIONS
+
+Hush operates differently from conventional browser extensions
+and browser-specific advertisement blockers.
+
+Its implementation includes:
+
+System-wide DNS-based advertisement and tracker filtering.
+
+A background helper process supervised by the tray
+application.
+
+Locally maintained and compiled filtering tables.
+
+Automatic filter list retrieval and signature verification.
+
+Local system configuration required for filtering.
+
+Per-user background operation and helper supervision.
+
+Some of these behaviours may resemble patterns monitored by
+antivirus and endpoint security products.
+
+Consequently, certain security products may classify individual
+Hush components as suspicious despite their intended purpose.
+
+WHAT USERS SHOULD KNOW
+
+A detection is not definitive proof of malware.
+
+Hush is developed as a Windows advertisement blocker.
+
+Its system-level architecture differs from conventional
+browser-based filtering applications.
+
+Detection results should be evaluated individually.
+
+Hush Labs does not recommend disabling antivirus protection
+or blindly allowing detected files.
+
+Users should verify that their installer originated from an
+official Hush Labs distribution before proceeding.
+
+VERIFYING AND REPORTING DETECTIONS
+
+If Windows Security identifies a Hush component, users should
+record the detection name and the affected executable.
+
+For further investigation, please provide:
+
+The exact Windows Security detection name.
+
+The affected Hush executable or component.
+
+The Hush version and build number.
+
+Relevant detection information or security logs.
+
+Reports can be submitted directly to our security department.
+
+Security       security@hushlabs.co
+(PGP key in keys/)
+
+Hush Labs will review submitted reports and investigate
+whether the detection is consistent with expected application
+behaviour.
+
+TROUBLESHOOTING
+
+Windows Security identifies a Hush component
+Record the detection name and affected file. Contact the
+security department with the relevant information.
+
+Hush helper stops unexpectedly
+The helper process may have been terminated by an external
+application or security product. Review the Windows Security
+protection history and relevant Hush logs.
+
+Detection occurs during installation
+Verify that the installer originated from an official
+Hush Labs distribution. Record the detection details and
+submit them to our security department.
+
+Detection continues after updating
+Application updates do not automatically establish that
+a previous detection has been resolved. Submit the new
+detection information for investigation.
+
+SUPPORT
+
+Before writing in, please check the troubleshooting section
+above and include any relevant detection information.
+
+Support        support@hushlabs.co
+Sales          sales@hushlabs.co
+Security       security@hushlabs.co  (PGP key in keys/)
+Press          press@hushlabs.co
+
+UK             +44 161 555 0188
+US             +1 415 555 0132
+
+Hours          Monday to Friday, 09:00-17:30 GMT
+Excluding UK public holidays
+Response       Within one business day
+
+Registered office
+Hush Labs Ltd
+14 Kingsway Business Park
+Oldfield Road
+Manchester M40 3PL
+United Kingdom
+
+US mailing address
+Hush Labs LLC
+Suite 210, 4001 Kennett Pike
+Wilmington, DE 19807
+USA
+
+Support is email-first. Phone lines are for installation and
+licensing problems; security detections and filtering questions
+are better by email where logs can be attached.
+
+COMPANY
+
+Hush Labs Ltd, registered in England and Wales, company number
+14882073. VAT no. GB 448 2210 73. ICO registration ZB512044.
+
+Data controller for the purposes of UK GDPR: Hush Labs Ltd at
+the registered office above. Hush processes no personal data
+beyond the email address you contact support from.
+
+LEGAL
+
+Copyright (C) 2024-2026 Hush Labs Ltd.
+
+Hush is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published
+by the Free Software Foundation, either version 3 of the
+licence, or (at your option) any later version.
+
+Hush is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+Full text: LICENSE.txt
+
+"Hush" and the shield device are trademarks of Hush Labs Ltd.
+All other trademarks are the property of their respective
+owners.
